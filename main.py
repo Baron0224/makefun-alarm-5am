@@ -15,29 +15,33 @@ Judge criteria, in order:
    exactly what it is doing to your morning.
 5. Lands on the first read, no setup to work out.
 
-Design: every snooze joke assumes the button is right
-there. This line moves the button: the clock has hidden it
-inside the sleeper's own dreams and set a nine-minute
-deadline to find it. The nine minutes is the smug detail --
-it is exactly one snooze cycle, so the clock is running a
-game with its own rules (criterion 4), and a half-asleep
-reader gets the whole picture in one pass (5). "Good
-morning!" keeps it a text from a machine, not a poem (1, 3).
+Design (v2, after round 2 scored 1089/6186): v1 hid the
+snooze button in the sleeper's dreams. It was still a
+snooze-button joke, and criterion 2 names that exact
+mechanism as tired. V2 changes the mechanism: the clock
+has already done something irreversible before the sleeper
+woke up -- it emailed the boss saying the sleeper is awake.
+Falling back asleep is no longer free; it makes both of
+them liars. The completed deed is the surprise (2), "us
+both" is the smug colluding appliance voice (4), and the
+trap is understood in one pass at 5 A.M. (5). "Good
+morning!" keeps it a machine text, not a poem (1, 3).
 
 Alternatives considered and rejected:
-- "I told your coffee machine you're on your way": warm,
-  but the clock is only a messenger; the hidden-button
-  version makes the clock the antagonist, which is funnier.
-- Anything with "snooze you lose": the brief names tired
-  puns as the thing to beat.
-- A resignation-letter line: that is a different contest's
-  worn standard by now.
+- Moving the coffee to the front porch: vivid, but assumes
+  a coffee drinker and the deed is reversible.
+- Three more alarms hidden in the walls: reads creepy
+  rather than cheerful, weakening criterion 4.
+- Telling the sun you'd be up to greet it: whimsical, but
+  the deed is not concretely irreversible.
+- The v1 hidden-button line: kept out for the round-2
+  reason above.
 """
 import os
 
 ENTRY = (
-    "Good morning! I hid your snooze button in your "
-    "dreams — you have exactly nine minutes to find it."
+    "Good morning! I already emailed your boss that you're "
+    "awake, so falling back asleep would make us both liars."
 )
 
 
